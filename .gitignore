@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data: committed so the backend can be deployed (Render/Docker) with the catalog
+# already built. It's only ~31MB. If you'd rather keep it out of Git, re-add these
+# lines and upload data/ to your host separately.
+#   data/images/
+#   data/metadata.csv
+#   data/embeddings.npy
+
+backend/scripts/eval_results.json
+
+# Kaggle credentials
+kaggle.json
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+.vscode/

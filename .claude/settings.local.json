@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(python -m venv .venv)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(curl -s -m 5 http://127.0.0.1:8000/health)",
+      "Bash(curl -s -m 2 http://127.0.0.1:8000/health)",
+      "Bash(break)",
+      "Bash(curl -s http://127.0.0.1:8000/health)",
+      "Bash(python scripts/evaluate.py)",
+      "Bash(docker --version)",
+      "Bash(curl -s -m 10 http://127.0.0.1:8000/health)"
+    ]
+  }
+}
